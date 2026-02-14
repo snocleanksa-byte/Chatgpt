@@ -1,0 +1,7 @@
+sale-collective/
+├─ index.html          ← الكود الكامل للموقع HTML + CSS + JS
+├─ images/             ← مجلد صور المنتجات والشعار (يمكنك إضافة أي صور)
+│   ├─ rice.jpg
+│   └─ oil.jpg
+├─ style.css           ← ملف CSS منفصل (اختياري، إذا أردت فصل CSS)
+├─ script.js           ← ملف JS منفصل (اختياري، إذا أردت فصل JS)
